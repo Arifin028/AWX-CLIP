@@ -1,0 +1,8 @@
+{
+  "name": "AWX CLIP",
+  "description": "Platform pemotong video AI otomatis dengan subtitle Bahasa Indonesia, auto reframing 9:16, dan ekspor MP4 1080P.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
